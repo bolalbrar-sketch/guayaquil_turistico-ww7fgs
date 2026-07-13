@@ -1,0 +1,1 @@
+# guayaquil_turistico-ww7fgs
